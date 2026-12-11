@@ -1,0 +1,13 @@
+{
+  "status": "Fixed before full effect check",
+  "rules": [
+    "Remove only exact previously observed British forum meta introduction when at start.",
+    "Remove standalone Markdown separator lines.",
+    "Remove leading Markdown heading/list markers and numbered-list prefixes.",
+    "Remove asterisk emphasis markers and initial Title label, keeping title words.",
+    "Preserve greetings, signatures, wording, sentence punctuation and other content."
+  ],
+  "same_rules_for": "All human, original GPT and fresh GPT texts",
+  "source": "Previously documented 25-pilot cleanup",
+  "raw_primary": true
+}

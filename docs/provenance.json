@@ -1,0 +1,16 @@
+{
+  "upstream_repository": "https://github.com/GanQiaoUC/LREC_MulDiLoC-HAP",
+  "upstream_commit": "1a7180b59e5af0c0d3c27ebd829eec658fc3a8a8",
+  "upstream_file_sha256": {
+    "original/Corpus&Data/MulDiLoC-HAP.csv": "91cf45c3e7b8ecd77d69d14af64c26308f7dc4b32fd55584afebbcd39480849a",
+    "original/Corpus&Data/measures.csv": "5a3d976f4b38b1fcf228d264b5da779d542e17a240dbf11eb1e4411acd54c4f6",
+    "original/Scripts/syntactic.py": "1e7b3f766adfda1f119b781e24a73d73aebb07a6ca1eda0692abb05efb33ad93"
+  },
+  "fresh_GPT_raw_archive_sha256": "a826414211860086894cea52b21fc8e3478222811217f072eaff2577fa1dbdfa",
+  "selection": "Consenting Nat/Sty/Phr/Par writers with nonblank texts and complete eight-feature scores in all three sessions. Exactly matches frozen final cohort.",
+  "primary_human_scores": "Published measures.csv, not recomputed raw scores.",
+  "fresh_reference_count": 900,
+  "included_pilot_count": 25,
+  "later_Batch_count": 875,
+  "full_raw_archive": "Retained separately; not needed for numerical reproduction in this repository."
+}

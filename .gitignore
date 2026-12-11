@@ -1,0 +1,9 @@
+.venv/
+.venv-scoring/
+__pycache__/
+*.pyc
+.env
+.env.*
+private/*
+!private/README.md
+.DS_Store

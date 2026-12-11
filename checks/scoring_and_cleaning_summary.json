@@ -1,0 +1,22 @@
+{
+  "human_raw_essays_checked": 1740,
+  "human_matches": 1738,
+  "human_mismatches": 2,
+  "human_cleaned_text_changes": 33,
+  "fresh_GPT_cleaned_changes": 339,
+  "original_GPT_cleaned_changes": 257,
+  "features": [
+    "MeanClauseLength",
+    "AvgDepLength",
+    "DepTypeEntropy",
+    "NominalDensity",
+    "NPComplexity",
+    "VPComplexity",
+    "MeanNPLength",
+    "PPDensity"
+  ],
+  "scales": "Fixed original human baseline SDs",
+  "primary_unchanged": true,
+  "intervals": "Earlier audit summary: 9999 joint paired-human/reference bootstrap replicates; earlier two pooled time contrasts and separate six assistance-specific contrasts. The final pooled analysis uses four-comparison Bonferroni intervals separately per metric/formatting setting (see results/run_settings.json). Raw-vs-cleaned difference was not significance-tested.",
+  "limits": "Previously chosen minimal formatting rules, not removal of all topic/content/register differences. No causal mechanism test."
+}

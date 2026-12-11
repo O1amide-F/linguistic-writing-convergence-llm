@@ -1,0 +1,1 @@
+Keep raw participant texts, personal correspondence, API keys, and receipts outside the public repository. This folder is ignored by Git except for this note. The private final analysis archive is a separate backup.

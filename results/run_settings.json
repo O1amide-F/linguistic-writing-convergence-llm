@@ -1,0 +1,31 @@
+{
+  "writers": 580,
+  "human_essays": 1740,
+  "GPT_essays": 900,
+  "features": [
+    "MeanClauseLength",
+    "AvgDepLength",
+    "DepTypeEntropy",
+    "NominalDensity",
+    "NPComplexity",
+    "VPComplexity",
+    "MeanNPLength",
+    "PPDensity"
+  ],
+  "baseline_SD": [
+    1.023204389122184,
+    0.30819467354433233,
+    0.04853087287864689,
+    0.9525211611146622,
+    0.0788020150266925,
+    2.409414264190957,
+    0.13731995136382238,
+    1.043987970098137
+  ],
+  "bootstrap_repeats": 9999,
+  "human_seed": 2026112901,
+  "GPT_seed": 2026111901,
+  "positive_means": "Extra convergence relative to the no-AI group; not percentages.",
+  "intervals": "Bonferroni normal intervals for four main contrasts, separately per metric and variant.",
+  "status": "Exploratory, not preregistered. Euclidean/raw primary; Manhattan/cleaned sensitivity."
+}
